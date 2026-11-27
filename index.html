@@ -3,16 +3,17 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Privacy Policy | AstroQuest AI</title>
+    <title>AstroQuest AI | Your Celestial Guide to Destiny and Manifestation</title>
     <style>
         :root {
-            --bg-color: #0A0E1A;
-            --card-bg: rgba(22, 28, 48, 0.7);
-            --border-color: rgba(212, 175, 55, 0.25);
+            --bg-color: #070A13;
+            --card-bg: rgba(20, 26, 46, 0.75);
+            --border-color: rgba(212, 175, 55, 0.28);
             --gold: #D4AF37;
-            --gold-light: #F3E5AB;
+            --gold-light: #F6E27A;
             --cyan: #4ECCA3;
-            --text-main: #E2E8F0;
+            --purple: #8B5CF6;
+            --text-main: #F1F5F9;
             --text-muted: #94A3B8;
         }
 
@@ -26,127 +27,182 @@
             font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
             background-color: var(--bg-color);
             color: var(--text-main);
-            line-height: 1.7;
-            padding: 24px 16px;
+            line-height: 1.6;
             background-image: 
-                radial-gradient(circle at 20% 15%, rgba(107, 70, 193, 0.15) 0%, transparent 40%),
-                radial-gradient(circle at 80% 80%, rgba(212, 175, 55, 0.1) 0%, transparent 40%);
+                radial-gradient(circle at 50% 10%, rgba(139, 92, 246, 0.18) 0%, transparent 55%),
+                radial-gradient(circle at 85% 70%, rgba(212, 175, 55, 0.12) 0%, transparent 45%),
+                radial-gradient(circle at 15% 85%, rgba(78, 204, 163, 0.1) 0%, transparent 45%);
             min-height: 100vh;
+            padding-bottom: 60px;
         }
 
         .container {
-            max-width: 860px;
+            max-width: 1000px;
             margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Hero */
+        .hero {
+            text-align: center;
+            padding: 80px 20px 50px;
+        }
+
+        .badge {
+            display: inline-block;
+            background: rgba(212, 175, 55, 0.12);
+            border: 1px solid rgba(212, 175, 55, 0.35);
+            color: var(--gold-light);
+            padding: 6px 16px;
+            border-radius: 30px;
+            font-size: 14px;
+            font-weight: 600;
+            margin-bottom: 20px;
+            letter-spacing: 0.5px;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            font-weight: 800;
+            background: linear-gradient(135deg, #FFF, var(--gold-light), #FFF);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 16px;
+            line-height: 1.2;
+        }
+
+        .hero p {
+            font-size: 19px;
+            color: var(--text-muted);
+            max-width: 680px;
+            margin: 0 auto 32px;
+        }
+
+        .cta-group {
+            display: flex;
+            justify-content: center;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 14px 28px;
+            border-radius: 12px;
+            font-size: 16px;
+            font-weight: 700;
+            text-decoration: none;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .btn-gold {
+            background: linear-gradient(135deg, #D4AF37, #B89726);
+            color: #070A13;
+            box-shadow: 0 8px 24px rgba(212, 175, 55, 0.3);
+        }
+
+        .btn-gold:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 12px 30px rgba(212, 175, 55, 0.45);
+        }
+
+        .btn-outline {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid var(--border-color);
+            color: var(--text-main);
+        }
+
+        .btn-outline:hover {
+            background: rgba(255, 255, 255, 0.1);
+            transform: translateY(-2px);
+        }
+
+        /* Features Grid */
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 24px;
+            margin-top: 40px;
+        }
+
+        .card {
             background: var(--card-bg);
             border: 1px solid var(--border-color);
             border-radius: 16px;
-            padding: 40px 32px;
-            backdrop-filter: blur(12px);
-            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+            padding: 30px 24px;
+            backdrop-filter: blur(10px);
+            transition: transform 0.2s, border-color 0.2s;
         }
 
-        header {
-            text-align: center;
-            border-bottom: 1px solid var(--border-color);
-            padding-bottom: 28px;
-            margin-bottom: 32px;
+        .card:hover {
+            transform: translateY(-4px);
+            border-color: var(--gold);
         }
 
-        .logo {
+        .card-icon {
             font-size: 32px;
-            font-weight: 800;
-            color: var(--gold);
-            letter-spacing: 1px;
-            display: inline-flex;
-            align-items: center;
-            gap: 8px;
-            margin-bottom: 8px;
-        }
-
-        .subtitle {
-            color: var(--text-muted);
-            font-size: 15px;
-        }
-
-        .effective-date {
+            margin-bottom: 16px;
             display: inline-block;
-            margin-top: 12px;
-            background: rgba(212, 175, 55, 0.1);
-            color: var(--gold-light);
-            padding: 4px 12px;
-            border-radius: 20px;
-            font-size: 13px;
-            border: 1px solid rgba(212, 175, 55, 0.2);
         }
 
-        h2 {
+        .card h3 {
+            font-size: 19px;
+            color: var(--gold-light);
+            margin-bottom: 10px;
+        }
+
+        .card p {
+            font-size: 14px;
+            color: var(--text-muted);
+            line-height: 1.6;
+        }
+
+        /* Policy & Trust */
+        .trust-section {
+            margin-top: 60px;
+            background: rgba(20, 26, 46, 0.5);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 16px;
+            padding: 32px;
+            text-align: center;
+        }
+
+        .trust-section h3 {
             color: var(--gold);
             font-size: 20px;
-            margin-top: 32px;
             margin-bottom: 12px;
-            display: flex;
-            align-items: center;
-            gap: 8px;
         }
 
-        p, li {
-            font-size: 15px;
-            color: var(--text-main);
-            margin-bottom: 14px;
-        }
-
-        ul {
-            padding-left: 24px;
-            margin-bottom: 16px;
-        }
-
-        li {
-            margin-bottom: 8px;
-        }
-
-        .highlight-box {
-            background: rgba(78, 204, 163, 0.08);
-            border-left: 4px solid var(--cyan);
-            padding: 16px 20px;
-            border-radius: 0 8px 8px 0;
-            margin: 20px 0;
+        .trust-section p {
+            color: var(--text-muted);
             font-size: 14px;
+            max-width: 650px;
+            margin: 0 auto 20px;
         }
 
-        .disclaimer-box {
-            background: rgba(212, 175, 55, 0.08);
-            border-left: 4px solid var(--gold);
-            padding: 16px 20px;
-            border-radius: 0 8px 8px 0;
-            margin: 20px 0;
-            font-size: 14px;
-        }
-
-        a {
-            color: var(--cyan);
-            text-decoration: none;
-            transition: color 0.2s;
-        }
-
-        a:hover {
-            color: var(--gold-light);
-            text-decoration: underline;
-        }
-
-        .nav-links {
-            margin-top: 40px;
-            padding-top: 24px;
-            border-top: 1px solid var(--border-color);
+        .trust-links {
             display: flex;
             justify-content: center;
-            gap: 24px;
+            gap: 20px;
             flex-wrap: wrap;
+        }
+
+        .trust-links a {
+            color: var(--cyan);
+            text-decoration: none;
+            font-weight: 500;
             font-size: 14px;
+        }
+
+        .trust-links a:hover {
+            text-decoration: underline;
         }
 
         footer {
             text-align: center;
-            margin-top: 32px;
+            margin-top: 60px;
             color: var(--text-muted);
             font-size: 13px;
         }
@@ -155,97 +211,73 @@
 <body>
 
 <div class="container">
-    <header>
-        <div class="logo">✨ AstroQuest AI</div>
-        <p class="subtitle">Your Celestial Guide to Destiny and Manifestation</p>
-        <div class="effective-date">Last Updated & Effective: November 26, 2026</div>
-    </header>
+    <section class="hero">
+        <div class="badge">✨ Powered by Ancient Vedic Wisdom & Modern AI</div>
+        <h1>AstroQuest AI</h1>
+        <p>Step into your personal cosmic sanctuary. Decode planetary movements, converse with Acharya Vashistha, and manifest your destiny with clarity.</p>
+        <div class="cta-group">
+            <a href="privacy-policy.html" class="btn btn-gold">🔒 Privacy Policy</a>
+            <a href="delete-account.html" class="btn btn-outline">🗑️ Account Deletion Portal</a>
+            <a href="terms.html" class="btn btn-outline">📜 Terms of Guidance</a>
+        </div>
+    </section>
 
-    <div class="highlight-box">
-        <strong>Privacy Commitment:</strong> AstroQuest AI is committed to protecting your privacy. We collect only the astrological birth parameters necessary to generate personalized Vedic charts, daily horoscopes, and spiritual guidance. We never sell, rent, or trade your personal information.
+    <div class="features">
+        <div class="card">
+            <div class="card-icon">🧘‍♂️</div>
+            <h3>Acharya Vashistha AI</h3>
+            <p>Engage in real-time personalized spiritual dialogues with our revered AI Astrologer. Built strictly upon classical Parashari principles.</p>
+        </div>
+
+        <div class="card">
+            <div class="card-icon">🪐</div>
+            <h3>Vedic Kundli & Dasha</h3>
+            <p>Compute high-precision natal charts, lagna, rashi, and Vimshottari Dasha timelines calculated according to precise planetary ephemeris.</p>
+        </div>
+
+        <div class="card">
+            <div class="card-icon">🌅</div>
+            <h3>Daily Morning Horoscopes</h3>
+            <p>Delivered punctually every morning at 07:30 AM. Receive your sign's daily focus, lucky colors, lucky numbers, and astrological remedies.</p>
+        </div>
+
+        <div class="card">
+            <div class="card-icon">📖</div>
+            <h3>Manifestation Diary</h3>
+            <p>Harness cosmic energies with sacred morning intention setting and reflective evening gratitude to track your manifestation streak.</p>
+        </div>
+
+        <div class="card">
+            <div class="card-icon">📄</div>
+            <h3>5-Page PDF Dossier</h3>
+            <p>Generate, download, and share your comprehensive Vedic Kundli Dossier in crisp high-resolution English or Hindi format.</p>
+        </div>
+
+        <div class="card">
+            <div class="card-icon">🛡️</div>
+            <h3>100% Privacy & Security</h3>
+            <p>Your birth details are encrypted and strictly protected. We never sell your personal data to advertisers. Full account control at your fingertips.</p>
+        </div>
     </div>
 
-    <h2>1. Information We Collect</h2>
-    <p>To provide accurate Vedic astrological calculations and a personalized spiritual experience, we collect the following categories of data:</p>
-    <ul>
-        <li><strong>Account Information:</strong> When you register or sign in via Google Sign-In or email, we receive your basic profile data (email address, display name, and unique user identifier) managed securely through Google Firebase Authentication.</li>
-        <li><strong>Astrological Birth Coordinates:</strong> To accurately calculate your Vedic natal chart (Lagna, Rashi, Nakshatra, and planetary degrees), you provide:
-            <ul>
-                <li>Full Name</li>
-                <li>Date of Birth</li>
-                <li>Time of Birth (optional, for exact rising sign)</li>
-                <li>Place / City of Birth (for precise geographical latitude and longitude ephemeris lookup)</li>
-                <li>Gender (optional)</li>
-            </ul>
-        </li>
-        <li><strong>Spiritual Journal & Manifestation Entries:</strong> Intention setting, evening gratitude notes, and manifestation diary entries that you explicitly save.</li>
-        <li><strong>Conversational Guidance Transcripts:</strong> Messages exchanged with our AI Astrologer (Acharya Vashistha) to maintain context during your spiritual consultation sessions.</li>
-        <li><strong>Purchase & Billing History:</strong> In-app purchases (such as PDF Kundli Dossiers or VIP Subscriptions) are processed entirely and securely by Google Play In-App Billing. We do not collect or store credit card, debit card, or bank account numbers.</li>
-    </ul>
-
-    <h2>2. How We Use Your Information</h2>
-    <p>Your data is used strictly for the following purposes:</p>
-    <ul>
-        <li>Generating personalized Vedic birth charts, Kundli diagrams, Dasha timelines, and daily planetary transit predictions.</li>
-        <li>Powering AI conversations with Acharya Vashistha adhering strictly to Vedic astrological tenets.</li>
-        <li>Generating your downloadable and shareable PDF Comprehensive Astrological Dossier.</li>
-        <li>Delivering timely morning notifications for your daily horoscope forecast (at 07:30 AM local time).</li>
-        <li>Managing user quotas, billing validation, and subscription status.</li>
-    </ul>
-
-    <h2>3. Data Security & Storage</h2>
-    <p>We implement enterprise-grade security protocols to safeguard your personal data:</p>
-    <ul>
-        <li>All communications between the AstroQuest AI app and our backend services are encrypted in transit using Transport Layer Security (TLS 1.3 / HTTPS).</li>
-        <li>Personal birth details and astrological records are securely stored on Google Cloud Firebase infrastructure with strict security rules ensuring that users can only access their own data.</li>
-        <li>We conduct regular security audits to prevent unauthorized access, alteration, or disclosure.</li>
-    </ul>
-
-    <h2>4. Third-Party Services</h2>
-    <p>We work with trusted industry leaders to operate our service:</p>
-    <ul>
-        <li><strong>Google Firebase:</strong> Used for authentication, Firestore database storage, and operational telemetry.</li>
-        <li><strong>Google Play Billing:</strong> Handles payment processing for in-app purchases and subscriptions under Google Play policies.</li>
-        <li><strong>Google Gemini / AI Infrastructure:</strong> Utilized for natural language interpretation of ancient astrological texts without storing personal identifying information in public training corpuses.</li>
-    </ul>
-
-    <h2>5. User Rights & Account Deletion</h2>
-    <p>You have full ownership and control over your personal data:</p>
-    <ul>
-        <li><strong>In-App Deletion:</strong> You can permanently delete your account and all associated data directly within the app by navigating to <em>Settings ➔ Delete Account (खाता हटाएं)</em>.</li>
-        <li><strong>Web-Based Deletion Request:</strong> If you have uninstalled the app or cannot access your device, you can submit a deletion request through our dedicated <a href="delete-account.html">Account Deletion Page</a> or by emailing us at <a href="mailto:support@astroquest.ai">support@astroquest.ai</a>.</li>
-        <li>Upon deletion, your account credentials, birth coordinates, chat history, and journal entries are permanently erased from our production databases within 24 to 48 hours.</li>
-    </ul>
-
-    <div class="disclaimer-box">
-        <strong>📜 Astrological & Guidance Disclaimer:</strong><br>
-        All horoscopes, Vedic charts, and guidance provided by AstroQuest AI are based on traditional Vedic astrological principles and computational models. They are designed exclusively for spiritual insight, self-reflection, and entertainment purposes. They do not constitute licensed medical, legal, mental health, or financial counsel.
+    <div class="trust-section">
+        <h3>Google Play Policy & User Transparency</h3>
+        <p>AstroQuest AI adheres to the highest data protection standards and Google Play Console policies. All predictions are for spiritual, reflection, and educational purposes.</p>
+        <div class="trust-links">
+            <a href="privacy-policy.html">Privacy Policy (गोपनीयता नीति)</a>
+            <span>•</span>
+            <a href="delete-account.html">Request Account Deletion (खाता विलोपन)</a>
+            <span>•</span>
+            <a href="terms.html">Terms of Guidance (सेवा की शर्तें)</a>
+            <span>•</span>
+            <a href="mailto:support@astroquest.ai">Contact Support: support@astroquest.ai</a>
+        </div>
     </div>
 
-    <h2>6. Children's Privacy</h2>
-    <p>AstroQuest AI does not knowingly collect or solicit personal information from individuals under the age of 13 (or under 16 in the European Economic Area). If we learn that we have collected information from a child without verified parental consent, we will promptly delete that information.</p>
-
-    <h2>7. Changes to This Privacy Policy</h2>
-    <p>We may update this Privacy Policy from time to time. Any changes will be posted on this page with an updated effective date. We encourage you to review this policy periodically.</p>
-
-    <h2>8. Contact Us</h2>
-    <p>If you have any questions, concerns, or requests regarding this Privacy Policy or your data, please contact our Data Protection Team at:</p>
-    <ul>
-        <li><strong>Email:</strong> <a href="mailto:support@astroquest.ai">support@astroquest.ai</a></li>
-        <li><strong>App:</strong> AstroQuest AI: Kundli & Astrology</li>
-        <li><strong>Entity:</strong> AstroQuest AI Global Team</li>
-    </ul>
-
-    <div class="nav-links">
-        <a href="index.html">🏠 Home Hub</a>
-        <a href="terms.html">📜 Terms of Service</a>
-        <a href="delete-account.html">🗑️ Account Deletion Request</a>
-    </div>
+    <footer>
+        &copy; 2026 AstroQuest AI. Built with precision for seekers across the globe.
+    </footer>
 </div>
-
-<footer>
-    &copy; 2026 AstroQuest AI. All rights reserved. Powered by Ancient Vedic Wisdom & Modern AI.
-</footer>
 
 </body>
 </html>

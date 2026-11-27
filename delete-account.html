@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Account and Data Deletion Request | AstroQuest AI</title>
+    <style>
+        :root {
+            --bg-color: #0A0E1A;
+            --card-bg: rgba(22, 28, 48, 0.7);
+            --border-color: rgba(212, 175, 55, 0.25);
+            --gold: #D4AF37;
+            --gold-light: #F3E5AB;
+            --cyan: #4ECCA3;
+            --red: #FF5252;
+            --text-main: #E2E8F0;
+            --text-muted: #94A3B8;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.7;
+            padding: 24px 16px;
+            background-image: 
+                radial-gradient(circle at 10% 20%, rgba(255, 82, 82, 0.08) 0%, transparent 40%),
+                radial-gradient(circle at 90% 70%, rgba(212, 175, 55, 0.1) 0%, transparent 40%);
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 16px;
+            padding: 40px 32px;
+            backdrop-filter: blur(12px);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+        }
+
+        header {
+            text-align: center;
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 24px;
+            margin-bottom: 32px;
+        }
+
+        .logo {
+            font-size: 30px;
+            font-weight: 800;
+            color: var(--gold);
+            letter-spacing: 1px;
+            margin-bottom: 8px;
+        }
+
+        h1 {
+            color: var(--text-main);
+            font-size: 24px;
+            margin-bottom: 8px;
+        }
+
+        .subtitle {
+            color: var(--text-muted);
+            font-size: 15px;
+        }
+
+        h2 {
+            color: var(--gold);
+            font-size: 19px;
+            margin-top: 28px;
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        p, li {
+            font-size: 15px;
+            color: var(--text-main);
+            margin-bottom: 12px;
+        }
+
+        ul {
+            padding-left: 24px;
+            margin-bottom: 16px;
+        }
+
+        li {
+            margin-bottom: 6px;
+        }
+
+        .danger-card {
+            background: rgba(255, 82, 82, 0.08);
+            border: 1px solid rgba(255, 82, 82, 0.3);
+            border-radius: 10px;
+            padding: 20px;
+            margin: 20px 0;
+        }
+
+        .step-box {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 10px;
+            padding: 18px;
+            margin-bottom: 16px;
+        }
+
+        .step-title {
+            font-weight: 700;
+            color: var(--gold-light);
+            margin-bottom: 6px;
+            font-size: 16px;
+        }
+
+        /* Form */
+        .form-group {
+            margin-bottom: 18px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 6px;
+            font-size: 14px;
+            color: var(--text-muted);
+            font-weight: 500;
+        }
+
+        input, textarea, select {
+            width: 100%;
+            padding: 12px 14px;
+            background: rgba(10, 14, 26, 0.8);
+            border: 1px solid rgba(212, 175, 55, 0.3);
+            border-radius: 8px;
+            color: #fff;
+            font-size: 15px;
+            outline: none;
+            transition: border-color 0.2s;
+        }
+
+        input:focus, textarea:focus, select:focus {
+            border-color: var(--gold);
+            box-shadow: 0 0 8px rgba(212, 175, 55, 0.2);
+        }
+
+        button.btn-danger {
+            background: linear-gradient(135deg, #FF5252, #D32F2F);
+            color: #fff;
+            border: none;
+            padding: 14px 28px;
+            font-size: 16px;
+            font-weight: 600;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: opacity 0.2s, transform 0.1s;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        button.btn-danger:hover {
+            opacity: 0.92;
+            transform: translateY(-1px);
+        }
+
+        a {
+            color: var(--cyan);
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        .nav-links {
+            margin-top: 36px;
+            padding-top: 20px;
+            border-top: 1px solid var(--border-color);
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            font-size: 14px;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 28px;
+            color: var(--text-muted);
+            font-size: 13px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <div class="logo">✨ AstroQuest AI</div>
+        <h1>Account & Data Deletion Request</h1>
+        <p class="subtitle">Google Play Policy Compliant Deletion Portal</p>
+    </header>
+
+    <div class="danger-card">
+        <strong>⚠️ Permanent Action:</strong> Requesting account deletion will permanently erase your personal birth details, Vedic charts, chat history with Acharya Vashistha, and journal entries. This action cannot be reversed.
+    </div>
+
+    <h2>Option 1: Delete Directly Inside the App (Instant)</h2>
+    <div class="step-box">
+        <div class="step-title">📱 Recommended Fast Method</div>
+        <p>If you have the AstroQuest AI app installed on your Android device:</p>
+        <ol style="padding-left: 20px; margin-bottom: 8px;">
+            <li>Open <strong>AstroQuest AI</strong> on your device.</li>
+            <li>Navigate to <strong>Settings (सेटिंग्स)</strong> from the top bar or profile icon.</li>
+            <li>Scroll to the bottom and tap <strong>"खाता हटाएं (Delete Account)"</strong> in red.</li>
+            <li>Confirm by clicking <em>"Yes, Delete Permanently"</em>.</li>
+        </ol>
+        <p style="margin-bottom: 0; font-size: 14px; color: var(--cyan);">✓ Your account and data are immediately wiped in real-time from our servers.</p>
+    </div>
+
+    <h2>Option 2: Web Deletion Request (If App is Uninstalled)</h2>
+    <div class="step-box">
+        <div class="step-title">🌐 Web-Based Deletion Request</div>
+        <p>If you have uninstalled the app or no longer have access to your mobile device, submit your registered account details below. Our team will verify and permanently purge your records within <strong>24 to 48 hours</strong>.</p>
+
+        <form id="deletionForm" onsubmit="handleDeletionSubmit(event)">
+            <div class="form-group">
+                <label for="userEmail">Registered Email Address *</label>
+                <input type="email" id="userEmail" required placeholder="name@example.com">
+            </div>
+
+            <div class="form-group">
+                <label for="userName">Full Name associated with the account *</label>
+                <input type="text" id="userName" required placeholder="e.g. Rakesh Bhawsar">
+            </div>
+
+            <div class="form-group">
+                <label for="reason">Reason for deletion (Optional)</label>
+                <select id="reason">
+                    <option value="No longer using the app">No longer using the app</option>
+                    <option value="Privacy preference">Privacy preference</option>
+                    <option value="Creating a fresh profile">Creating a fresh profile</option>
+                    <option value="Other">Other</option>
+                </select>
+            </div>
+
+            <button type="submit" class="btn-danger">
+                🗑️ Submit Account Deletion Request
+            </button>
+        </form>
+    </div>
+
+    <h2>What Data Will Be Deleted?</h2>
+    <p>Upon processing your deletion request, the following records are permanently expunged:</p>
+    <ul>
+        <li><strong>Account Authentication Credentials:</strong> User ID, email, password hash, or linked Google identity.</li>
+        <li><strong>Personal Birth Information:</strong> Full name, date of birth, time of birth, birth city, and coordinates.</li>
+        <li><strong>Astrological Data:</strong> Generated Vedic charts, Kundli planetary calculations, and Dasha periods.</li>
+        <li><strong>AI Chat History:</strong> All conversation transcripts with Acharya Vashistha.</li>
+        <li><strong>Manifestation Diary:</strong> Daily morning intentions and evening reflections.</li>
+    </ul>
+
+    <h2>Data Retention Policy</h2>
+    <p>We do not retain personal identifying data following deletion. Certain anonymized financial transaction identifiers (such as Google Play purchase order IDs) may be maintained solely to comply with statutory accounting, anti-fraud, and tax audit obligations, as permitted under applicable law.</p>
+
+    <h2>Need Assistance?</h2>
+    <p>If you have any questions or require immediate assistance, you can directly email our Data Protection Officer at: <a href="mailto:support@astroquest.ai?subject=Urgent%20Account%20Deletion%20Request">support@astroquest.ai</a>.</p>
+
+    <div class="nav-links">
+        <a href="index.html">🏠 Home Hub</a>
+        <a href="privacy-policy.html">🔒 Privacy Policy</a>
+        <a href="terms.html">📜 Terms of Service</a>
+    </div>
+</div>
+
+<footer>
+    &copy; 2026 AstroQuest AI. Dedicated to User Privacy & Security.
+</footer>
+
+<script>
+function handleDeletionSubmit(e) {
+    e.preventDefault();
+    const email = document.getElementById('userEmail').value.trim();
+    const name = document.getElementById('userName').value.trim();
+    const reason = document.getElementById('reason').value;
+
+    const subject = encodeURIComponent("AstroQuest AI Account Deletion Request: " + email);
+    const body = encodeURIComponent(
+        "Hello AstroQuest AI Support Team,\n\n" +
+        "I request the permanent deletion of my AstroQuest AI account and all associated personal data.\n\n" +
+        "Registered Email: " + email + "\n" +
+        "Registered Name: " + name + "\n" +
+        "Reason: " + reason + "\n\n" +
+        "Please confirm once the account and all associated birth and chat records have been deleted.\n\n" +
+        "Thank you."
+    );
+
+    window.location.href = "mailto:support@astroquest.ai?subject=" + subject + "&body=" + body;
+
+    alert(
+        "Thank you! Your email client has been prepared with your deletion request. " +
+        "Please click 'Send' in your email app. Our support team will process your deletion within 24-48 hours."
+    );
+}
+</script>
+
+</body>
+</html>
